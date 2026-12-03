@@ -1,11 +1,11 @@
-answer= input("Did pulling the code work?")
+answer= input("Did pulling the code work!")
 
-if  answer =="YeS":
-    print("YES IT DID")
-elif answer == "NO":
+if  answer =="YeS!":
+    print("YES it DID")
+elif answer == "No":
     print("well if you can see this then it did work, you lied. lying is bad")
-elif answer == "maybe":
-    print("Well you did it!")
+elif answer == "MAYBE":
+    print("Good job i guess")
 else:
     print("not sure?")
 
