@@ -3,8 +3,8 @@ if  answer =="YeS":
     print("Yes I did")
 elif answer == "NO":
     print("well if you can see this then it did work, you lied. lying is bad")
-elif answer == "maybe":
-    print("Well you did it!")
+elif answer == "MAYBE":
+    print("Good job i guess")
 else:
     print("not sure?")
 
